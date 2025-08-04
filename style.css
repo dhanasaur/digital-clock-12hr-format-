@@ -1,0 +1,23 @@
+/* style.css */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #111;
+    margin: 0;
+    font-family: 'Courier New', monospace;
+}
+
+.clock-container {
+    background-color: #222;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.5);
+}
+
+#clock {
+    color: #0f0;
+    font-size: 60px;
+    letter-spacing: 3px;
+}
